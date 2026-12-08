@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of notepadpp.
 
+## [4.0.1](https://github.com/sous-chefs/notepadpp/compare/v4.0.0...v4.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([aceb5d7](https://github.com/sous-chefs/notepadpp/commit/aceb5d7f6faa83d63710fcf8c2ff0be7da35b427))
+
 ## [4.0.0](https://github.com/sous-chefs/notepadpp/compare/v3.0.3...v4.0.0) (2026-11-12)
 
 
